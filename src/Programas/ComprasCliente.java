@@ -10,33 +10,34 @@ import java.util.Scanner;
  * @author Judith Gomez
  */
 public class ComprasCliente {
-    public static void main(String[] args){
-        // Declaración de variables
-        String nombre;
-        double compra1, compra2, compra3, total, promedio;
-
+    public static void main(String[] args) {
         Scanner lectura = new Scanner(System.in);
 
         // Entrada de datos
         System.out.print("Ingrese el nombre del cliente: ");
-        nombre = lectura.nextLine();
+        String nombre = lectura.nextLine();
 
         System.out.print("Ingrese compra 1: ");
-        compra1 = lectura.nextDouble();
+        double compra1 = lectura.nextDouble();
 
         System.out.print("Ingrese compra 2: ");
-        compra2 = lectura.nextDouble();
+        double compra2 = lectura.nextDouble();
 
         System.out.print("Ingrese compra 3: ");
-        compra3 = lectura.nextDouble();
+        double compra3 = lectura.nextDouble();
 
         // Proceso de datos
-        total = compra1 + compra2 + compra3;
-        promedio = total / 3;
+        double total = compra1 + compra2 + compra3;
+        double promedio = total / 3;
+        double igv = total * 0.18;
+        double montoAPagar = total + igv;
 
         // Salida de datos
         System.out.println("Cliente: " + nombre);
-        System.out.println("Total compras: " + total);
+        System.out.println("Total sin IGV: " + total);
         System.out.println("Promedio compras: " + promedio);
+        System.out.println("IGV (18%): " + igv);
+        System.out.println("Monto a pagar: " + montoAPagar);
+        System.out.println("Proyecto actualizado en GitHub y Jenkins");
     }
 }
